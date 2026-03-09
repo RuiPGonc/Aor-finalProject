@@ -1,0 +1,52 @@
+<root>
+  <States>
+    <item>
+      <id>1</id>
+      <state>Planning</state>
+    </item>
+    <item>
+      <id>2</id>
+      <state>Ready</state>
+    </item>
+    <item>
+      <id>3</id>
+      <state>Proposed for Contest</state>
+    </item>
+    <item>
+      <id>4</id>
+      <state>Approved for Contest</state>
+    </item>
+    <item>
+      <id>5</id>
+      <state>In Progress</state>
+    </item>
+      <item>
+      <id>6</id>
+      <state>Finished</state>
+    </item>
+      <item>
+      <id>7</id>
+      <state>Cancelled</state>
+    </item>
+      <item>
+      <id>8</id>
+      <state>Open</state>
+    </item>
+      <item>
+      <id>9</id>
+      <state>OnGoing</state>
+    </item>
+      <item>
+      <id>10</id>
+      <state>Concluded</state>
+    </item>
+    <item>
+      <id>11</id>
+      <state>Refused for Contest</state>
+    </item>
+    <item>
+      <id>12</id>
+      <state>Planned</state>
+    </item>
+  </States>
+</root>

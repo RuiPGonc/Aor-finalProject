@@ -1,0 +1,117 @@
+#findContestGeneralContainer {
+  height: 100vh;
+  display: flex;
+
+  /* Direction of the items, can be row or column */
+  flex-direction: column;
+}
+
+#findContestMain {
+  flex: 1;
+  margin-top: 46px;
+  margin-bottom: 46px;
+}
+
+.contestListRow {
+  background-color: white;
+  border-top: #a6a6a6 solid 1px;
+  border-bottom: #a6a6a6 solid 1px;
+  color: #a6a6a6;
+  font-weight: 300;
+}
+
+.contestRowTitleCell {
+  width: 45%;
+  padding-top: 7px;
+  padding-bottom: 5px;
+  padding-left: 15px;
+  padding-right: 15px;
+  font-size: 1vw;
+  font-weight: 400;
+  color: #404040;
+}
+
+.findContestDateRangeTable {
+  width: 100%;
+}
+
+.findContestDateRangeDatesCell {
+  width: 85%;
+}
+
+.findContestDateRangeIconCell{
+text-align: right;
+padding: 0;
+color: #a6a6a6;
+}
+
+.findContestDateRangeIconCell svg {
+  width:50%;
+  height: 100%;
+  margin: 0;
+}
+.findContestDateRangeIconCell svg:hover {
+cursor: pointer;
+color:#8fafd4;
+transition: 0.3s;
+}
+
+.p-calendar .p-inputtext {
+  flex: 1 1 auto;
+  width: 1%;
+  font-size: 0.8vw;
+  border: none;
+  font-family: "Be Vietnam Pro", sans-serif;
+  padding: 7px 10px 5px 5px;
+  background-color: inherit !important;
+}
+
+.p-inputtext {
+  margin-bottom: 10px;
+}
+
+.contestRowDateCells {
+  width: 20%;
+  font-size: 0.8vw;
+}
+.contestRowDateCells span {
+  color: #404040;
+  font-weight: 400;
+}
+
+.contestRowStateCell {
+  width: 10%;
+  font-size: 0.8vw;
+}
+
+.contestRowIconCell {
+  text-align: center;
+  vertical-align: middle;
+  width: 5%;
+  padding-bottom: 2px;
+}
+
+.contestRowIconCell svg {
+  width: 55%;
+  height: 100%;
+  color: #a6a6a6;
+}
+.contestRowIconCell svg:hover {
+  color: #8fafd4;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.centeredFindContest {
+  text-align: center;
+  margin: 0;
+  position: absolute;
+  width: 100%;
+  top: 50%;
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+}
+
+.centeredFindContest h1 {
+  color: black;
+}

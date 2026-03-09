@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"bean"},{"l":"dao"},{"l":"dto"},{"l":"entity"},{"l":"enumClass"},{"l":"sendMail"},{"l":"service"},{"l":"websocket"}];updateSearchResults();

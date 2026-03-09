@@ -1,0 +1,26 @@
+BUGS IDENTIFICADOS
+OK - A edição de dados de Concurso não está a funcionar;
+OK - A edição de dados de Projeto não está a funcionar;
+. Adições de skills / keywords / interesses com comportamento errático
+OK - Adição de Necessary Resources na criação de projeto com bugs de input
+
+. Depois de aceitar um convite para integrar um projeto, o alerta devia renderizar novo layout
+. Depos de um gestor de concurso aceitar um projeto, a caixa da esquerda devia ser renderizada e o estado do projeto atualizado
+. Quando alterado, Avatar deve aparecer no header.
+. Depois do gestor submeter um projeto na página do concurso, a renderização devia ser diferente
+. Gestor de concurso não está a conseguir ver GanttChart de projeto candidato
+
+
+EM FALTA
+. Alertas personalizados
+. Pergunta de validação aquando da mudança de estados de concurso (e projeto?).
+. Recarregar alertas após aceitação de convite
+. Contactos favoritos e alerta de mensagens novas no chat
+
+A PENSAR
+. Faz sentido permitir edição de projeto quando este já não está em estado planning (eg. gestão de membros)?
+
+. VERIFICAR APARECIMENTO DE TAÇA DE VENCEDOR NA LISTAGEM DE PROJECTOS DENTRO DO CONCURSO
+
+ASSUMIDO
+. Acentuação e caracteres especiais no PDF das regras se em Português.

@@ -1,0 +1,98 @@
+#createContestGeneralContainer {
+    height: 100vh;
+    display: flex;
+  
+    /* Direction of the items, can be row or column */
+    flex-direction: column;
+  }
+  
+  #createContestMain {
+    flex: 1;
+    margin-top: 46px;
+    margin-bottom: 46px;
+  }
+
+  .createContestNameInput {
+    width: 100%;
+    padding: 4px 10px 4px 10px;
+    background-color: white;
+    color: #730217;
+    border: #a6a6a6 solid 1px;
+    border-radius: 5px;
+    font-size: 1vw;
+    font-weight: 800;
+    height: 6vh;
+  }
+
+
+  .createContestDescriptionInput {
+    width: 100%;
+    padding: 5px 10px 5px 10px;
+    background-color: white;
+    color: #404040;
+    border: #a6a6a6 solid 1px;
+    border-radius: 6px;
+    font-size: 0.9vw;
+    height: 26vh;
+    resize: none;
+  }
+
+  .createContestDateInput {
+    width: 100%;
+    padding: 4px 10px 4px 10px;
+    background-color: white;
+    color: #404040;
+    border: #a6a6a6 solid 1px;
+    border-radius: 5px;
+    font-size: 0.9vw;
+    height: 6vh;
+  }
+  .createContestDateInput:hover {
+    cursor: pointer;
+  }
+
+  .createContestNumberInput {
+    width: 100%;
+    padding: 4px 10px 4px 10px;
+    background-color: white;
+    color: #404040;
+    border: #a6a6a6 solid 1px;
+    border-radius: 5px;
+    font-size: 0.9vw;
+    height: 6vh;
+  }
+
+  .createContestSaveButton {
+    width: 100%;
+    height: 6vh;
+    background-color: white;
+    color: #a6a6a6;
+    border: #a6a6a6 solid 2px;
+    border-radius: 5px;
+    font-size: 1vw;
+  }
+  .createContestSaveButton:hover {
+    cursor: pointer;
+    color: white;
+    background-color: #c01722;
+    border: #c01722 solid 2px;
+  }
+
+  
+  .centeredCreateContest {
+    text-align: center;
+    margin: 0;
+    position: absolute;
+    width: 100%;
+    top: 50%;
+    -ms-transform: translateY(-50%);
+    transform: translateY(-50%);
+  }
+
+  .createContestButtonCell{
+    width: 47.5%;
+  }
+  
+  .centeredCreateContest h1 {
+    color: black;
+  }

@@ -1,0 +1,28 @@
+<root>
+  <workPlaces>
+    <item>
+      <id>1</id>
+      <local>Porto</local>
+    </item>
+    <item>
+      <id>2</id>
+      <local>Viseu</local>
+    </item>
+    <item>
+      <id>3</id>
+      <local>Vila Real</local>
+    </item>
+    <item>
+      <id>4</id>
+      <local>Coimbra</local>
+    </item>
+    <item>
+      <id>5</id>
+      <local>Tomar</local>
+    </item>
+    <item>
+      <id>6</id>
+      <local>Lisboa</local>
+    </item>
+  </workPlaces>
+</root>

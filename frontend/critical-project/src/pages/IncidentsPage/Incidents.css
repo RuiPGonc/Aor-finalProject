@@ -1,0 +1,101 @@
+#incidentsGeneralContainer {
+    height: 100vh;
+    display: flex;
+  
+    /* Direction of the items, can be row or column */
+    flex-direction: column;
+  }
+  
+  #incidentsMain {
+    flex: 1;
+    margin-top: 46px;
+    margin-bottom: 46px;
+  }
+
+  .incidentsSizeContainer {
+    height: 100%;
+    width: 100%;
+    margin-top: 46px;
+    position: fixed;
+    z-index: 0;
+    top: 0;
+    left: 0;
+    padding: 4%;
+  
+    /* background-color: #D9D9D9; */
+  }
+
+  .incidentsInfoMainContainer {
+    position: relative;
+    top: 0;
+    height: 73vh;
+
+    /* background-color: aliceblue; */
+  }
+  
+  .logEntryBox {
+    position: relative;
+    top: 0;
+    height: 63vh;
+    background-color: #d9d9d9;
+    padding: 2%;
+    overflow-y: auto;
+  }
+
+  .logEntry {
+    width: 100%;
+    font-size: 0.8vw;
+    background-color: white;
+    margin-bottom: 1px;
+  }
+
+  .logEntryTimeCell {
+    padding-left: 10px;
+    width: 15%;
+  }
+
+  .logEntryTimeCell input {
+    background-color: inherit;
+    color: #a6a6a6;
+    border: none;
+    font-size: 0.8vw;
+  }
+
+  .logEntryDescriptionCell {
+    color: #404040;
+  }
+
+  .logEntryAuthorCell {
+    padding-left: 10px;
+    width: 15%;
+    color: #a6a6a6;
+    font-size: 0.7vw;
+  }
+  
+  .newLogInputCell {
+    width: 90%;
+    padding: 0;
+  }
+
+  .newLogInput {
+    border: #AECCF2 solid 2px;
+    border-right: none;
+    background-color: white;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    position: absolute;
+    font-size: 0.9vw;
+    font-weight: 400;
+    padding: 5px 15px 5px 15px;
+    width: 90%;
+    height: 100%;
+    resize: none;
+    bottom: 0;
+    left: 0;
+  }
+  .newLogInput:focus {
+    border:#c01722 solid 2px;
+    outline: none;
+    color: #404040;
+  }
+  

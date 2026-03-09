@@ -1,0 +1,172 @@
+#homeGeneralContainer {
+  height: 100vh;
+  display: flex;
+
+  /* Direction of the items, can be row or column */
+  flex-direction: column;
+}
+
+.effectDiv{
+  background-color: aquamarine;
+  z-index: 10;
+}
+
+#homeMain {
+  flex: 1;
+  margin-top: 46px;
+  margin-bottom: 46px;
+}
+
+.splitInThree {
+  height: 100%;
+  width: 33.33%;
+  position: fixed;
+  z-index: 0;
+  top: 0;
+  overflow-x: hidden;
+  margin-bottom: 46px;
+}
+
+.centeredHome {
+  text-align: center;
+  margin: 0;
+  position: absolute;
+  width: 100%;
+  top: 50%;
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+
+  /* background-color: aliceblue; */
+}
+
+.splitInThreeLeft {
+  left: 0;
+}
+
+.splitInThreeMiddle {
+  left: 33.33%;
+}
+
+.splitInThreeRight {
+  right: 0;
+}
+
+.actionDiv{
+  position: relative;
+  margin: 20%;
+  height: 65vh;
+  z-index: 0;
+}
+
+.sectionBox {
+  position: relative;
+  padding: 10%;
+  background-color: #D9D9D9;
+  height: 65vh;
+  border: #D9D9D9 solid 5px;
+  z-index: 5;
+}
+.sectionBox:hover {
+  transition: 0.1s;
+  cursor: pointer;
+}
+
+.sectionBoxAlt {
+  position: relative;
+  padding: 10%;
+  background-color:#730217;
+  height: 65vh;
+  border: #730217 solid 5px;
+  z-index: 5;
+  display: none;
+}
+.sectionBoxAlt:hover {
+  transition: 0.1s;
+  cursor: pointer;
+}
+
+.sectionBox h1 {
+  position: absolute;
+  text-align: left;
+  top: 15%;
+  left: 10%;
+  font-size: 2.5vw;
+  font-weight: 800;
+  color: #730217;
+}
+
+.sectionBoxAlt h1 {
+  position: absolute;
+  text-align: left;
+  top: 15%;
+  left: 10%;
+  font-size: 2.5vw;
+  font-weight: 800;
+  color: #D9D9D9;
+}
+
+.sectionBox img {
+  position: absolute;
+  bottom: 15%;
+  right: 10%;
+  z-index: 3;
+  width: 60%;
+}
+
+.sectionBoxAlt img {
+  position: absolute;
+  bottom: 15%;
+  right: 10%;
+  z-index: 3;
+  width: 60%;
+}
+
+.splitSectionBox {
+  position: relative;
+  margin-bottom: 1vh;
+  background-color: #D9D9D9;
+  color: #730217;
+  height: 32vh;
+  border: #D9D9D9 solid 5px;
+  display: none;
+}
+.splitSectionBox:hover {
+  cursor: pointer;
+  background-color: #730217;
+  border: #730217 solid 5px;
+  color: #D9D9D9;
+  transition: 0.1s;
+}
+
+.splitSectionBox h1 {
+  position: relative;
+  text-align: center;
+  width: 100%;
+  top: 35%;
+  font-size: 2.3vw;
+  font-weight: 800;
+}
+
+
+
+/* .firstVertical {
+  border-left: 4px solid #730217;
+  height: 90%;
+  position: absolute;
+  left: 33.33%;
+  top: 50%;
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+  z-index: 2;
+}
+
+.secondVertical {
+  border-left: 4px solid #730217;
+  height: 90%;
+  position: absolute;
+  left: 66.66%;
+  top: 50%;
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+  z-index: 2;
+} */

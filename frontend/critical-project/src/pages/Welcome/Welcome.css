@@ -1,0 +1,208 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+  color: white;
+  font-family: "Be Vietnam Pro", sans-serif;
+}
+
+.generalContainer {
+  height: 100%;
+}
+
+.split {
+  height: 100%;
+  width: 50%;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  overflow-x: hidden;
+}
+
+.left {
+  left: 0;
+  background-color: #f2f2f2;
+}
+
+.right {
+  right: 0;
+  background-color: #f2f2f2;
+}
+
+.centered {
+  text-align: center;
+  margin: 0;
+  position: absolute;
+  width: 100%;
+  top: 50%;
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+}
+
+.centered img {
+  width: 75%;
+}
+
+.vertical {
+  border-left: 4px solid #730217;
+  height: 90%;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+  z-index: 2;
+}
+
+.welcomeFormTitle {
+    color: #c01722;
+    font-size: 600%;
+    margin-bottom: 5%;
+    margin-top: 0;
+}
+
+.centered .shortInputLeft {
+  width: 34%;
+  margin: 0 2% 0.25em auto;
+  display: inline;
+}
+
+.centered .shortInputRight {
+  width: 34%;
+  margin: 0 auto 0.25em auto;
+  display: inline;
+}
+
+.welcomeSelectWorkplace {
+  width: 34%;
+  border-radius: 0px;
+  color: gray;
+  display: inline;
+  padding: 12px 20px;
+}
+.welcomeSelectWorkplace:focus {
+box-shadow: none !important;
+outline: black solid 2px;
+outline-offset: -2px;
+border: none;
+border-radius: 4px;
+}
+
+.welcomeSelectPhotoUrlTable td {
+  /* border: black solid 1px; */
+  padding: 0;
+  background-color: white;
+}
+
+.welcomeSelectPhotoUrlTable {
+  width: 70%;
+  margin: 0 auto 0.25em auto;
+  border: #A6A6A6 solid 1px;
+}
+
+.photoUrlInputCell {
+  width: 90%;
+}
+
+.photoUrlInputCell input {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  border:none;
+}
+
+.photoUrlIconCell {
+  color: #A6A6A6;
+}
+.photoUrlIconCell:hover {
+  color: #AECCF2;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.photoUrlIconCell svg {
+  height:100%;
+  width:55%;
+}
+
+.centered .largeInput {
+  width: 70%;
+  margin: 0 auto 0.25em auto;
+  display: block;
+}
+
+.centered .welcomeBioInput {
+  width: 70%;
+  min-height: 10em;
+  margin: 0 auto 0.25em auto;
+  padding: 12px 20px;
+  display: block;
+  resize: none;
+  border: 1px solid #A6A6A6;
+}
+
+.welcomeLogoutButton {
+  border: solid 2px #A6A6A6;
+  color: #A6A6A6;
+  padding: 12px 20px;
+  margin: 0 2% 0.25em auto;
+  cursor: pointer;
+  width: 34%;
+}
+.welcomeLogoutButton:hover {
+  color: #8fafd4;
+  border: solid 2px #8fafd4;
+  transition: 0.3s;
+  background-color: white;
+}
+
+.welcomeSaveButton {
+  border: solid 2px #730217;
+  color:#730217;
+  padding: 12px 20px;
+  margin: 0 auto 0.25em auto;
+  cursor: pointer;
+  width: 34%;
+}
+.welcomeSaveButton:hover {
+    background-color: #c01722;
+    color: #f2f2f2;
+    border: solid 2px #c01722;
+    transition: 0.3s;
+}
+
+
+/* ------------ AVATARS MODAL --------------------- */
+
+.avatarsTable {
+  width: 100%;
+  background-color: #f2f2f2;
+  margin-top: 1%;
+  margin-bottom: 1.5%;
+}
+
+.avatarsTableTopRowCell {
+  padding-top: 5%;
+  padding-bottom: 5%;
+}
+
+.avatarsTableBottomRowCell {
+  padding-top: 5%;
+  padding-bottom: 5%;
+}
+
+.avatarsTable td {
+  /* border: black solid 1px; */
+  text-align: center;
+  width: 33.33%;
+}
+
+.avatar{
+  height: 15vh;
+  width: 15vh;
+  border-radius: 50%;
+}
+
+.avatar:hover{
+  cursor: pointer;
+}

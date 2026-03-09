@@ -1,0 +1,145 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+  color: white;
+  font-family: "Be Vietnam Pro", sans-serif;
+}
+
+.generalContainer {
+  height: 100%;
+  background-color: #f2f2f2;
+}
+
+.split {
+  height: 100%;
+  width: 50%;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  overflow-x: hidden;
+}
+
+.left {
+  left: 0;
+}
+
+.right {
+  right: 0;
+}
+
+.centered {
+  text-align: center;
+  margin: 0;
+  position: absolute;
+  width: 100%;
+  top: 50%;
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+}
+
+.centered img {
+  width: 75%;
+}
+
+.vertical {
+  border-left: 4px solid #730217;
+  height: 90%;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+  z-index: 2;
+}
+
+.criticalTitle {
+    color: #c01722;
+    font-size: 600%;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+
+.centered h4 {
+    color: #730217;
+    font-size: 300%;
+    font-weight: 400;
+    margin-top: 0;
+    margin-bottom: 10%;
+}
+
+.centered input {
+  width: 50%;
+  padding: 12px 20px;
+  margin: 0 auto 0.25em auto;
+  display: block;
+  border: 1px solid light#A6A6A6;
+  box-sizing: border-box;
+}
+
+.loginButton {
+  border: solid 2px #730217;
+  color:#730217;
+  padding: 12px 20px;
+  margin: 0 auto 0.25em auto;
+  cursor: pointer;
+  width: 50%;
+}
+.loginButton:hover {
+    background-color: #c01722;
+    color: #f2f2f2;
+    border: solid 2px #c01722;
+    transition: 0.3s;
+}
+
+.centered p {
+  font-weight: 400;
+  font-size: small;
+  color: #A6A6A6;
+  margin: 0.75em 0 1em 0;
+}
+.centered p:hover {
+  color: #404040;
+  text-decoration: underline;
+  cursor: pointer;
+  transition: 0.1s;
+}
+
+.signinButton {
+    font-family: "Be Vietnam Pro", sans-serif;
+    color:#A6A6A6;
+    background-color: white;
+    width: 50%;
+    padding: 12px 20px;
+    margin: 0 auto 0.25em auto;
+    display: block;
+    border: solid 2px #A6A6A6;
+    box-sizing: border-box;;
+  }
+  .signinButton:hover {
+    cursor: pointer;
+    color: white;
+    background-color: #AECCF2;
+    border: solid 2px #AECCF2;
+    transition: 0.3s;
+}
+
+.Toastify__toast {
+  border-radius: 10px !important;
+  /* box-shadow: none !important; */
+  background: white !important;
+}
+
+.Toastify__toast-body {
+  font-family: "Be Vietnam Pro", sans-serif;
+  color: #404040;
+  font-size: 0.9vw;
+  font-weight: 500;
+  width: 30vw;
+  box-shadow: none;
+  padding-left: 10px !important;
+}
+
+.Toastify__close-button--light {
+  color: #404040 !important;
+}

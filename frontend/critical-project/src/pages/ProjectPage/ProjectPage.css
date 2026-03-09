@@ -1,0 +1,1311 @@
+#projectPageGeneralContainer {
+  height: 100vh;
+  display: flex;
+
+  /* Direction of the items, can be row or column */
+  flex-direction: column;
+}
+
+#projectPageMain {
+  flex: 1;
+  margin-top: 46px;
+  margin-bottom: 46px;
+}
+
+.projectPageLeftContainer {
+  height: 100%;
+  width: 33.33%;
+  margin-top: 46px;
+  position: fixed;
+  z-index: 0;
+  top: 0;
+  left: 0;
+  overflow-x: hidden;
+  padding: 4%;
+
+  /* background-color: beige; */
+}
+
+.projectPageLeftElementsBox {
+  position: relative;
+  top: 0;
+  height: 73vh;
+
+  /* background-color:aliceblue; */
+}
+
+.projectPageProjectInfoBox {
+  position: relative;
+  top: 0;
+  height: 73vh;
+  background-color: #d9d9d9;
+  padding: 4%;
+  padding-left: 5%;
+}
+
+.projectPageProjectInfoBoxML {
+  position: relative;
+  top: 0;
+  height: 60vh;
+  background-color: #d9d9d9;
+  padding: 4%;
+  padding-left: 4%;
+}
+
+.projectInfoBoxTitle {
+  color: #730217;
+  font-size: 3vw;
+  font-weight: 600;
+  margin-bottom: 2.5%;
+}
+
+.projectInfoBoxTitleTableIconCell {
+  width: 15%;
+  vertical-align: top;
+  text-align: right;
+  vertical-align: top;
+}
+
+.projectInfoBoxTitleTableIconCell svg {
+  color: white;
+  width: 25px;
+  height: 25px;
+}
+.projectInfoBoxTitleTableIconCell svg:hover {
+  color: #8fafd4;
+  cursor: pointer;
+}
+
+.projectInfoBoxTitleTableML {
+  width: 100%;
+}
+
+
+.projectInfoBoxTitleTableIconCellML {
+  width: 15%;
+  color: #a6a6a6;
+  vertical-align: top;
+  text-align: right;
+}
+
+.projectInfoBoxTitleTableIconCellML svg {
+  width: 25px;
+  height: 25px;
+}
+.projectInfoBoxTitleTableIconCellML svg:hover {
+  color: #8fafd4;
+  cursor: pointer;
+}
+
+.trophyIcon {
+  color: white;
+}
+
+.projectInfoBoxTitleML {
+  color: #730217;
+  font-size: 2.5vw;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.projectInfoBoxState {
+  color: #a6a6a6;
+  font-size: 0.9vw;
+  font-weight: 400;
+  margin-bottom: 1%;
+}
+
+.projectInfoInputStateCell{
+  width: 75%;
+}
+
+.projectInfoInputState {
+  width: 100%;
+  border-radius: 0px;
+  border: none;
+  color: #a6a6aa;
+  background-color: #f2f2f2;
+  font-size: 0.9vw;
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+  padding: 6px 10px 6px 10px;
+}
+
+.projectInfoInputStateFullWidth {
+  width: 100%;
+  border-radius: 0px;
+  border: none;
+  color: #a6a6aa;
+  background-color: #f2f2f2;
+  font-size: 0.9vw;
+  border-radius: 20px;
+  padding: 6px 10px 6px 10px;
+}
+
+.projectInfoChangeState {
+  width: 100%;
+  border-radius: 0px;
+  border: none;
+  color: #a6a6aa;
+  background-color: #f2f2f2;
+  font-size: 0.9vw;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+  padding: 6px 15px 6px 10px;
+  text-align: center;
+}
+.projectInfoChangeState:hover {
+cursor: pointer;
+background-color: white;
+}
+
+
+
+/* MEMBERS DROPDOWN START */
+.projectInfoChangeStateOptions {
+  display: none;
+  position: absolute;
+  right: 15px;
+  width:66.66%;
+  z-index: 1;
+  transition-delay: 1s;
+  padding-bottom: 5px;
+  text-align: left;
+}
+
+.projectStateOptions {
+  color: #a6a6a6;
+  background-color: white;
+  padding: 5px 10px 5px 10px; 
+  display: block;
+  font-size: 0.8vw;
+  border-radius: 25px;
+  
+  margin: 5px 0 0 0;
+}
+.projectStateOptions:hover {
+  cursor: pointer;
+  color: white;
+  background-color: #aeccf2;
+  transition: 0.3s;
+}
+
+.projectInfoChangeStateDiv:hover .projectInfoChangeStateOptions {
+  display: block;
+}
+/* MEMBERS DROPDOWN END */
+
+.projectInfoBoxSelectState {
+  width: 100%;
+  border-radius: 0px;
+  border: none;
+  color: #a6a6aa;
+  background-color: #f2f2f2;
+  font-size: 0.9vw;
+  border-radius: 20px;
+  padding-left: 10px;
+}
+.projectInfoBoxSelectState:focus {
+  box-shadow: none !important;
+  background-color: #f2f2f2;
+  color: #404040;
+  outline: none;
+  border: none;
+}
+
+.projectInfoBoxSelectState option {
+  color: #a6a6a6;
+  font-size: 0.9vw;
+  background-color: #f2f2f2;
+}
+
+.projectInfoBoxLab {
+  color: #404040;
+  font-size: 1vw;
+  font-weight: 400;
+}
+
+.projectInfoTeamContainer {
+  position: absolute;
+  bottom: 0;
+  width: 90%;
+  margin-bottom: 6%;
+
+  /* background-color: aquamarine; */
+}
+
+.projectInfoTeam {
+  position: relative;
+  color: #404040;
+  font-size: 1vw;
+  font-weight: 400;
+}
+
+.projectInfoTeam h4 {
+  bottom: -10px;
+  position: relative;
+  color: #404040;
+  font-size: 1vw;
+  font-weight: 400;
+}
+
+.projectInfoBoxTeamMembersContainer {
+  color: #404040;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  overflow-y: auto;
+  max-height: 27vh;
+
+  /* background-color: aliceblue; */
+}
+
+.projectInfoBoxTeamMembersContainerML {
+  color: #404040;
+  justify-content: flex-start;
+  align-items: center;
+  overflow-x: auto;
+  white-space: nowrap;
+  width: fit-content;
+  background-color: magenta;
+}
+
+
+.projectInfoTeamTable td {
+  border: black solid 1px;
+  width: 100%;
+}
+
+.projectInfoBoxTeamMembersContainerMLL {
+  color: #404040;
+  justify-content: flex-start;
+  align-items: center;
+  overflow-x: auto;
+  white-space: nowrap;
+  width: 100%;
+  background-color: purple;
+}
+
+.projectInfoBoxTeamMember {
+  display: inline-block;
+  margin-top: 3%;
+  margin-right: 5%;
+}
+
+.teamMemberPictureDiv {
+  width: 8vh;
+}
+
+.projectInfoBoxTeamMember img{
+  object-fit: cover;
+  height: 8vh;
+  width: 100%;
+  border-radius: 50%;
+}
+
+.projectInfoBoxTeamMemberML {
+  display: inline-block;
+  margin-top: 3%;
+  margin-right: 5%;
+  margin-bottom: 3%;
+}
+
+.projectInfoBoxTeamMember:last-child {
+  margin-right: 0;
+}
+
+.projectInfoBoxTeamMemberML:last-child {
+  margin-right: 0;
+}
+
+.projectInfoBoxTeamMemberML img {
+  width: 100%;
+  border-radius: 50%;
+}
+
+.joinUsTeamMember {
+  background-color: #f2f2f2;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: #c01722 solid 3px;
+}
+
+.emptyTeamMember {
+  background-color: #f2f2f2;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: #c01722 solid 3px;
+}
+
+/* MEMBERS DROPDOWN START */
+.teamMemberOptions {
+  display: none;
+  position: absolute;
+  background-color: white;
+  min-width: 45%;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+  transition-delay: 1s;
+  padding-bottom: 5px;
+}
+
+.teamMemberOptionsName {
+  color: #404040;
+  padding: 5px 10px 0 10px;
+  margin: 0;
+  display: block;
+  font-size: 0.9vw;
+}
+.teamMemberOptionsName:hover {
+  cursor: pointer;
+  color: #8fafd4;
+  text-decoration: underline;
+  transition: 0.2s;
+}
+
+.emptyTeamMemberOption {
+  color: #404040;
+  padding: 5px 10px 0 10px;
+  margin: 0;
+  display: block;
+  font-size: 0.9vw;
+}
+
+.projectInfoBoxTeamMember:hover .teamMemberOptions {
+  display: block;
+}
+
+.teamMemberOptionsRole {
+  color: #a6a6a6;
+  padding: 0 10px 0 10px;
+  margin-bottom: 0;
+  display: block;
+  font-size: 0.8vw;
+}
+/* MEMBERS DROPDOWN END */
+
+.projectPageButtonsContainer {
+  display: inline-flex;
+  width: 100%;
+  margin-top: 2.5vh;
+
+  /* background-color: aliceblue; */
+}
+
+.acceptanceButtonsBundle {
+  width: 100%;
+  display: inline-flex;
+  margin: 0;
+  padding: 0;
+}
+
+.projectPageButtons {
+  margin-top: 2.5vh;
+  padding: 5%;
+  height: 10vh;
+  background-color: #d9d9d9;
+  color: white;
+  width: 100%;
+}
+.projectPageButtons:hover {
+  cursor: pointer;
+  color: #8fafd4;
+  background-color: #d9d9d9;
+  transition: 0.3s;
+}
+
+.projectSmallPageButtonLeft,
+.projectSmallPageButtonCenter {
+  height: 10vh;
+  background-color: #d9d9d9;
+  color: white;
+  width: 33.33%;
+  text-align: center;
+  border: none;
+  border-right: white solid 1px;
+}
+
+.projectSmallPageButtonLeftMedium {
+  height: 10vh;
+  background-color: #d9d9d9;
+  color: white;
+  width: 50%;
+  text-align: center;
+  border: none;
+  border-right: white solid 1px;
+}
+
+.projectSmallPageButtonRight {
+  height: 10vh;
+  background-color: #d9d9d9;
+  color: white;
+  width: 33.33%;
+  text-align: center;
+  border: none;
+}
+
+.projectSmallPageButtonRightMedium,
+.acceptButtonMedium {
+  height: 10vh;
+  background-color: #d9d9d9;
+  color: white;
+  width: 50%;
+  text-align: center;
+  border: none;
+}
+
+.acceptanceLabel {
+  height: 10vh;
+  background-color: #d9d9d9;
+  color: white;
+  width: 100%;
+  text-align: center;
+  border: none;
+  pointer-events: none;
+}
+.acceptanceLabel input {
+  height: 100%;
+  background-color: inherit;
+  color: white;
+  width: 100%;
+  text-align: center;
+  border: none;
+  font-size: 1.2vw;
+  font-weight: 600;
+}
+
+.projectSmallPageButtonLeft:hover,
+.projectSmallPageButtonCenter:hover,
+.projectSmallPageButtonLeftMedium:hover,
+.projectSmallPageButtonRightMedium:hover {
+  cursor: pointer;
+  color: #8fafd4;
+  /* border:#8fafd4 solid 2px; */
+  transition: 0.3s;
+}
+
+.projectSmallPageButtonRight:hover {
+  cursor: pointer;
+  background-color: #8fafd4;
+  color: white;
+  transition: 0.3s;
+}
+
+.projectSmallPageButtonLeft svg,
+.projectSmallPageButtonCenter svg,
+.projectSmallPageButtonRight svg {
+  width: 50%;
+  height: 50%;
+}
+
+.projectSmallPageButtonLeftMedium svg,
+.projectSmallPageButtonRightMedium svg {
+  width: 50%;
+  height: 50%;
+}
+
+.projectPageButtonTable {
+  /* border: black solid 1px; */
+  position: relative;
+  width: 100%;
+}
+
+.projectPageButtonTable:hover {
+  /* border: black solid 1px; */
+  transition: 0.3s;
+  color: #8fafd4;
+}
+
+.winnerButtonTable {
+  /* border: black solid 1px; */
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border: #730217 solid 2px;
+}
+.winnerButtonTable:hover {
+  /* border: black solid 1px; */
+  transition: 0.3s;
+  color: white;
+  background-color: #c01722;
+  cursor: pointer;
+  border: #c01722 solid 2px;
+}
+
+.declineButtonMedium {
+  height: 10vh;
+  background-color: #d9d9d9;
+  color: white;
+  width: 50%;
+  text-align: center;
+  border: none;
+  border-right: white solid 1px;
+}
+
+.declineButtonMedium input {
+  height: 100%;
+  background-color: inherit;
+  color: white;
+  width: 100%;
+  text-align: center;
+  border: none;
+  font-size: 1.2vw;
+  font-weight: 600;
+}
+.declineButtonMedium input:hover {
+  cursor: pointer;
+  background-color: #730217;
+  color: white;
+  transition: 0.3s;
+}
+
+.acceptButtonMedium input {
+  height: 100%;
+  background-color: inherit;
+  color: white;
+  width: 100%;
+  text-align: center;
+  border: none;
+  font-size: 1.2vw;
+  font-weight: 600;
+}
+.acceptButtonMedium input:hover {
+  cursor: pointer;
+  background-color: darkolivegreen;
+  color: white;
+  transition: 0.3s;
+}
+
+.winnerButtonDiv {
+  height: 10vh;
+  background-color: #d9d9d9;
+  color: #730217;
+  width: 100%;
+  text-align: center;
+}
+
+.winnerButtonTitleCell {
+  font-size: 1.5vw;
+  font-weight: 600;
+}
+
+.winnerButtonIconCell {
+  width: 20%;
+  text-align: right;
+  padding-right: 5px;
+}
+
+.winnerButtonIconCell svg {
+  position: relative;
+  top: 0;
+  width: 100%;
+  height: 40%;
+}
+
+.winnerBottomMarkDiv {
+  height: 10vh;
+  background-color: #d9d9d9;
+  color: #730217;
+  width: 100%;
+  text-align: center;
+}
+
+.winnerBottomMarkTable {
+  /* border: black solid 1px; */
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border: #730217 solid 2px;
+}
+
+.winnerBottomMarkTable td {
+  /* border: black solid 1px; */
+  text-align: center;
+  font-size: 2vw;
+  font-weight: 600;
+}
+
+.winnerBottomMarkTable td svg {
+  height: 100%;
+  width: 10%;
+  padding-bottom: 2%;
+  margin-left: 2%;
+}
+
+/* .projectApplyButtonDiv {
+  margin-top: 2.5vh;
+  height: 8vh;
+  background-color: #d9d9d9;
+  color: white;
+  width: 100%;
+} */
+/* .projectApplyButtonDiv:hover {
+  cursor: pointer;
+  color: white;
+  background-color: #8fafd4;
+  transition: 0.3s;
+} */
+
+/* .projectApplyButton {
+  border: black solid 1px;
+  height: 100%;
+  position: relative;
+  width: 100%;
+} */
+
+/* .projectApplyButtonTitleCell {
+  font-size: 1.5vw;
+  font-weight: 600;
+  text-align: right;
+  padding-right: 5px;
+} */
+
+.projectPageButtonTitleCell {
+  font-size: 1.5vw;
+  font-weight: 600;
+}
+
+.projectApplyButtonIconCell {
+  width: 33%;
+  text-align: left;
+  padding-left: 5px;
+}
+
+.projectPageButtonIconCell {
+  width: 33%;
+  text-align: right;
+  padding-right: 5px;
+}
+
+.projectPageButtonIconCell svg {
+  position: relative;
+  top: 0;
+  width: 35%;
+  height: 35%;
+}
+
+/* .projectApplyButtonIconCell svg {
+  position: relative;
+  top: 0;
+  width: 45%;
+  height:60%;
+} */
+
+.centeredButtonIcon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+/* --------------------------------------------------------------------------- */
+
+.projectPageRightContainer {
+  height: 100%;
+  width: 66.66%;
+  margin-top: 46px;
+  position: fixed;
+  z-index: 0;
+  top: 0;
+  left: 33.33%;
+  overflow-x: hidden;
+  padding: 4%;
+
+  /* background-color: antiquewhite; */
+}
+
+.projectPageRightContentBox {
+  position: relative;
+  top: 0;
+  padding-bottom: 7%;
+
+  /* background-color:aquamarine; */
+}
+
+.accordionContainer {
+  margin-bottom: 5%;
+}
+
+.accordion-item {
+  border: none;
+}
+
+.accordion-header {
+  background-color: #d9d9d9;
+}
+
+.accordion-button {
+  background-color: #d9d9d9;
+  border: none;
+  height: 10vh;
+}
+.accordion-button:focus {
+  box-shadow: none !important;
+}
+
+.accordion {
+  /* altera cor de fundo do acordeão ativo */
+  --bs-accordion-active-bg: #d9d9d9;
+}
+
+.accordionHeaderTable {
+  width: 100%;
+  /* background-color: aliceblue; */
+}
+
+.accordionHeaderTitleCell {
+  color: #730217;
+  font-size: 2vw;
+  font-weight: 600;
+}
+
+.accordionHeaderPlanificationTitleCell {
+  color: #730217;
+  font-size: 2vw;
+  font-weight: 600;
+  width: 35%;
+}
+.accordionHeaderPlanificationSubtitleCell {
+  color: #404040;
+  padding-top: 10px;
+  font-size: 0.9vw;
+  font-weight: 400;
+  text-align: right;
+  padding-right: 3%;
+  padding-bottom: 0;
+}
+
+.accordionHeaderIconCell {
+  color: #a6a6a6;
+  text-align: left;
+  width: 6%;
+}
+.accordionHeaderIconCell svg {
+  width: 25px;
+  height: 25px;
+}
+.accordionHeaderIconCell svg:hover {
+  color: #8fafd4;
+}
+
+.accordionHeaderIconCell a {
+  color: #a6a6a6;
+}
+
+.accordion-body {
+  background-color: #f2f2f2;
+}
+
+.accordionProjectTaskContainer {
+  border-top: #a6a6a6 solid 1px;
+}
+
+.accordionProjectTaskTable {
+  width: 100%;
+  background-color: white;
+  color: #404040;
+  border-bottom: #a6a6a6 solid 1px;
+}
+
+.accordionProjectTaskTableOrderCell {
+  width: 10%;
+  font-size: 2vw;
+  text-align: center;
+}
+
+.accordionProjectTaskTableNameCell {
+  font-size: 1vw;
+  font-weight: 600;
+  padding-top: 5px;
+}
+
+.accordionProjectTaskTableManagerCell {
+  font-size: 0.9vw;
+  padding-bottom: 5px;
+}
+
+.accordionProjectTaskTableDateLabelCell {
+  width: 7%;
+  font-size: 0.9vw;
+  font-weight: 600;
+  padding-bottom: 5px;
+}
+
+.accordionProjectTaskTableDateCell {
+  width: 15%;
+  font-size: 0.9vw;
+  padding-bottom: 5px;
+}
+
+.accordionProjectTaskTableDateCell input {
+  border: none;
+  background-color: inherit;
+  color: #404040;
+}
+
+.accordionProjectTaskTableDurationLabelCell {
+  width: 6%;
+  font-size: 0.9vw;
+  font-weight: 600;
+  padding-bottom: 5px;
+}
+
+.accordionProjectTaskTableDurationCell {
+  width: 10%;
+  font-size: 0.9vw;
+  padding-bottom: 5px;
+}
+
+.accordionProjectTaskTableIconCell {
+  width: 5%;
+  padding-right: 10px;
+  color: #a6a6a6;
+}
+
+.accordionProjectTaskTableIconCell svg {
+  width: 25px;
+  height: 25px;
+}
+
+.accordionProjectTaskTableIconCell svg:hover {
+  cursor: pointer;
+  color: #8fafd4;
+}
+
+.projectDescriptionCell p {
+  color: #404040;
+  font-size: 1vw;
+  margin-bottom: 0;
+}
+
+.centeredProjectPage {
+  text-align: center;
+  margin: 0;
+  position: absolute;
+  width: 100%;
+  top: 50%;
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+}
+
+/* ---------------------------- MODALS CUSTOMIZATION ---------------------------- */
+/* PROJECT DESCRIPTION MODAL */
+.editProjectDescriptionModal {
+  border: #a6a6a6 solid 1px;
+  color: #404040;
+  border-radius: 5px;
+  height: 30vh;
+  width: 100%;
+  font-size: 0.9vw;
+  padding: 5px;
+  margin-top: 5px;
+  margin-bottom: 1.8vh;
+  resize: none;
+}
+
+.editProjectModalSelectProjectState {
+  border: #a6a6a6 solid 1px;
+  color: gray;
+  border-radius: 5px;
+  width: 100%;
+  font-size: 0.9vw;
+  padding: 5px;
+}
+.editProjectModalSelectProjectState:focus {
+  box-shadow: none !important;
+  outline: black solid 2px;
+  outline-offset: -2px;
+  border: none;
+  border-radius: 4px;
+}
+.editProjectModalSelectProjectState::placeholder {
+  color: #a6a6a6;
+}
+
+.editProjectModalTeamContainer {
+  max-height: 18vw;
+  margin: 1.8vw 0 0 0;
+  padding: 5px 15px 10px 15px;
+  border: #a6a6a6 solid 1px;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+  overflow-y: auto;
+  border-bottom: none;
+
+  /* background-color: #f2f2f2; */
+}
+
+.editProjectModalTeamDiv {
+  border-top: #a6a6a6 solid 1px;
+
+  /* background-color: aliceblue; */
+}
+
+.editTeamModalLabel {
+  font-size: 1.1vw;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.editProjectModalTeamUser {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  color: #404040;
+  border-bottom: #a6a6a6 solid 1px;
+}
+
+.editProjectModalTeamUser td {
+  /* border: black solid 1px; */
+  font-size: 0.9vw;
+}
+
+.editProjectModalTeamUserImageCell {
+  text-align: center;
+  width: 8%;
+}
+
+.editProjectModalTeamUserImageCell img {
+  height: 2.5vw;
+  margin: 5px;
+  border-radius: 50%;
+}
+
+/* .editProjectModalTeamUserNameCell {
+} */
+
+.editProjectModalTeamUserRoleCell {
+  width: 10%;
+  text-align: right;
+}
+
+.editProjectModalTeamUserInvitationCell {
+  position: relative;
+  padding-left: 3% !important;
+  padding-right: 3% !important;
+  width: 30%;
+
+  /* background-color: #8fafd4; */
+}
+
+.editProjectModalAcceptButton {
+  width: 45%;
+  height: 3.5vh;
+  font-size: 80%;
+  border: #a6a6a6 solid 1px;
+  background-color: #f2f2f2;
+}
+.editProjectModalAcceptButton:hover {
+  border: #8fbf60 solid 1px;
+  background-color: #8fbf60;
+  color: white;
+  transition: 0.3s;
+}
+
+.editProjectModalDeclineButton {
+  width: 45%;
+  height: 3.5vh;
+  font-size: 80%;
+  border: #a6a6a6 solid 1px;
+  background-color: #f2f2f2;
+  float: right;
+}
+.editProjectModalDeclineButton:hover {
+  border: #c01722 solid 1px;
+  background-color: #c01722;
+  color: white;
+  transition: 0.3s;
+}
+
+.editProjectModalInvited {
+  width: 100%;
+  height: 3.5vh;
+  font-size: 80%;
+  border: none;
+  background-color: inherit;
+  pointer-events: none;
+}
+
+.editProjectModalTeamUserIconCell {
+  width: 7.5%;
+  text-align: center;
+}
+
+.editProjectModalTeamUserIconCell svg {
+  width: 30%;
+  height: 100%;
+}
+.editProjectModalTeamUserIconCell svg:hover {
+  cursor: pointer;
+  color: #8fafd4;
+  transition: 0.3s;
+}
+
+.editProjectModalSearchContainer {
+  background-color: #f2f2f2;
+  border: #a6a6a6 solid 1px;
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 5px;
+  overflow-y: auto;
+}
+
+.editProjectModalSearchBox {
+  width: 100%;
+  height: 6vh;
+}
+
+/* .editProjectModalSearchBox td {
+  border:#c01722 solid 1px;
+} */
+
+.editProjectModalSearchInput {
+  background-color: inherit;
+  border: none;
+  color: #404040;
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+  width: 100%;
+  font-size: 0.9vw;
+  padding: 5px 5px 5px 15px;
+}
+
+.editProjectModalSearchInput:focus {
+  outline: none;
+}
+
+.editProjectModalSearchIconCell {
+  position: relative;
+  text-align: center;
+}
+
+.editProjectModalSearchIconCell svg {
+  position: relative;
+  width: 30%;
+  height: 100%;
+}
+.editProjectModalSearchIconCell svg:hover {
+  color: #8fafd4;
+  cursor: pointer;
+}
+
+.ganttChartContainerTitle {
+  color: #730217;
+  font-size: 1.8vw;
+  font-weight: 600;
+}
+
+.ganttChartContainerSubtitle {
+  color: #730217;
+  font-size: 1vw;
+  font-weight: 600;
+  margin-bottom: 1%;
+}
+
+.ganttChartContainer {
+  max-height: 60vh;
+  overflow-y: auto;
+}
+
+._WuQ0f {
+  font-weight: 600;
+  padding-left: 5px;
+}
+
+._3lLk3 {
+  width: fit-content;
+  padding-left: 0;
+}
+
+g{
+  color: white;
+  font-weight: 600;
+  font-size: 1.2vh;
+}
+
+
+.editResourceInputDiv {
+  background-color: white;
+  color: #a6a6a6;
+  border: #730217 2px solid;
+  border-radius: 5px;
+  padding: 0;
+  margin-bottom: 5px;
+}
+
+.editResourceTableDiv {
+  background-color: white;
+  border: #a6a6a6 1px solid;
+  border-radius: 5px;
+  padding: 5px 2% 7px 2%;
+  margin-bottom: 5px;
+  max-height: 30vh;
+  overflow-y: auto;
+}
+
+.applyForContestNameCell {
+  width: 90%;
+  font-weight: 400;
+  padding: 5px 15px 5px 10px;
+  font-size: 0.9vw;
+}
+
+.applyForContestIconCell {
+  text-align: right;
+  padding-right: 10px;
+  font-size: 0.9vw;
+}
+
+.applyForContestIconCell:hover {
+  color: #8fafd4;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.TiDocumentText{
+  z-index: 15;
+  color: #404040;
+}
+
+.searchedUserDiv{
+  border-top: #a6a6a6 solid 1px;
+}
+
+.searchedUserBox{
+  display: block;
+  position: relative;
+  right: 0;
+  top: 0;
+  font-size: 0.8vw;
+  width: 100%;
+  max-height: 20vh;
+  overflow-y: auto;
+  border-collapse: collapse;
+}
+
+.searchedUserRow {
+  border-bottom:#a6a6a6 solid 1px;
+  background-color: white;
+}
+.searchedUserRow:hover {
+  cursor: pointer;
+}
+
+.searchedUserBox td{
+  /* border: black solid 1px; */
+  /* border-top: #a6a6a6 solid 1px; */
+  padding: 3px 15px 3px 15px;
+}
+
+/* .searchedUserContentCell{
+width: 20%;
+} */
+
+.searchedUserTitleCell {
+  width: 5%;
+  font-weight: 600;
+}
+
+.changeStateConfirmationModalTable {
+  width: 100%;
+  /* border: black solid 1px; */
+}
+
+.changeStateConfirmationModalTitleCell {
+  color: #730217;
+  font-size: 1.8vw;
+  font-weight: 600;
+  padding-top: 2%;
+}
+
+.changeStateConfirmationModalTextCell p{
+  margin-top: 2vh;
+  margin-bottom: 2vh;
+  font-size: 1vw;
+}
+
+.changeStateConfirmationModalButtonCell{
+  width: 45%;
+}
+
+.changeStateConfirmationModalSpaceCell{
+  width: 10%;
+}
+
+.changeStateConfirmationModalCancelButton {
+  background-color: inherit;
+  border: #D9D9D9 solid 2px;
+  background-color: inherit;
+  color:#D9D9D9;
+  border-radius: 5px;
+  height: 6vh;
+  width: 100%;
+  font-size: 1vw;
+  margin-top: 1vh;
+  margin-bottom: 2vh;
+  text-align: center;
+}
+.changeStateConfirmationModalCancelButton:hover {
+  border: #8fafd4 solid 2px;
+  color: #8fafd4;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.changeStateConfirmationModalYesButton {
+  background-color: inherit;
+  border:#730217 solid 2px;
+  background-color: inherit;
+  color:#730217;
+  border-radius: 5px;
+  height: 6vh;
+  width: 100%;
+  font-size: 1vw;
+  margin-top: 1vh;
+  margin-bottom: 2vh;
+  text-align: center;
+}
+.changeStateConfirmationModalYesButton:hover {
+  background-color: #c01722;
+  color:#F2F2F2;
+  border: #c01722 solid 2px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.newProjectMembersContainer {
+  position: absolute;
+  bottom: 0;
+  width: 90%;
+  margin-bottom: 6%;
+
+  /* background-color: rgb(104, 236, 192); */
+}
+
+.newProjectMembersTable {
+  width: 100%;
+}
+
+.newProjectMembersTableLabelCell{
+  color: #404040;
+  font-size: 1vw;
+  font-weight: 400;
+}
+
+.newProjectMembersTableTeamCell{
+  justify-content: flex-start;
+  align-items: center;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.newProjectMembersTableTeamCellTall{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  overflow-y: auto;
+  max-height: 27vh;
+}

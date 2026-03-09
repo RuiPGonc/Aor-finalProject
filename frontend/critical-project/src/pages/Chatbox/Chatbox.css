@@ -1,0 +1,299 @@
+/* #c01722 */
+
+#chatboxGeneralContainer {
+  height: 100vh;
+  display: flex;
+
+  /* Direction of the items, can be row or column */
+  flex-direction: column;
+}
+
+#chatboxMain {
+  flex: 1;
+  margin-top: 46px;
+  margin-bottom: 46px;
+}
+
+.chatBoxLeftContainer {
+  height: 100%;
+  width: 33.33%;
+  margin-top: 46px;
+  position: fixed;
+  z-index: 0;
+  top: 0;
+  left: 0;
+  overflow-x: hidden;
+  padding: 4%;
+  /* background-color: #f1f1f1; */
+}
+
+.chatBoxContactsBox {
+  position: relative;
+  top: 0;
+  height: 73vh;
+  background-color: #d9d9d9;
+  padding: 18px 10% 5% 10%;
+}
+
+.chatBoxContactsBoxTitle {
+  color: #730202;
+  font-size: 2vw;
+  font-weight: 600;
+}
+
+.searchBar {
+  width: 100%;
+  height: 5vh;
+  padding: 5px 5px 5px 10px;
+  font-size: 1.8vh;
+  border: none;
+  margin-top: 3%;
+  margin-bottom: 8%;
+  border-radius: 5px;
+  background-color: white;
+}
+
+.contactsWrapper {
+  position: inherit;
+  background-color: inherit;
+  height: 50vh;
+  padding-right: 10px;
+  overflow-y: scroll;
+  
+  /* background-color: #F2DBAE; */
+}
+
+.contactTableOuterDiv {
+  margin-bottom: 2%;
+}
+
+.contactTableOuterDivHighlight {
+  border: #c01722 solid 2px !important;
+  border-radius: 5px;
+}
+
+.contactTable {
+  background-color: white;
+  height: 9vh;
+  width: 100%;
+  border-radius: 5px;
+  border-collapse: collapse;
+  border-style: none;
+  margin-bottom: 0;
+  scroll-margin-right: 10px;
+}
+
+.contactTable td {
+  /* border: white solid 1px; */
+}
+
+.contactImageCell {
+  text-align: center;
+  width: 25%;
+  padding: 0;
+}
+
+.contactImage {
+  width: 6vh;
+  height: 6vh;
+  margin-top: 0;
+  margin-bottom: 0;
+  border-radius: 50%;
+  /* border:#536173 solid 1px; */
+}
+
+.contactAlertIconCell {
+  vertical-align: top;
+  text-align: right;
+  padding-top: 5px;
+  padding-right: 10px;
+  color: #c01722;
+}
+
+.contactAlertIconCell svg {
+  width: 40%;
+  height: 50%;
+}
+
+.contactNameCell {
+  height: 5vh;
+  vertical-align: bottom;
+  font-weight: 600;
+  font-size: 0.9vw;
+  width: 60%;
+  color: #404040;
+}
+
+.contactNicknameCell {
+  vertical-align: top;
+  font-weight: 500;
+  font-size: 0.7vw;
+  color: #8fafd4;
+}
+
+.chatBoxRightContainer {
+  height: 100%;
+  width: 66.66%;
+  margin-top: 46px;
+  position: fixed;
+  z-index: 0;
+  top: 0;
+  left: 33.33%;
+  overflow-x: hidden;
+  padding: 4%;
+
+  /* background-color: #D9D9D9; */
+}
+
+.chatBoxMessagesContainer {
+  position: relative;
+  top: 0;
+  height: 73vh;
+  /* background-color:aquamarine; */
+}
+
+.chatBoxMessagesBox {
+  position: relative;
+  top: 0;
+  height: 63vh;
+  background-color: #d9d9d9;
+  padding: 4%;
+  overflow-y: auto;
+}
+
+/* MESSAGE BUBBLE */
+
+.chatBoxMessageDiv {
+  /* border: black solid 1px; */
+  display: table;
+  margin-bottom: 2%;
+  width: 100%;
+}
+
+.chatBoxMessageTable {
+  color: #404040;
+  /* background-color: #F2DBAE; */
+  font-size: 0.8vw;
+  border-radius: 5px;
+  float: left;
+  width: 66%;
+}
+
+/* .chatBoxMessageTable td {
+  border: black solid 1px;
+} */
+
+.chatBoxMessageImageCell {
+  width: 15%;
+  text-align: center;
+  padding: 5px 0px 5px 0px;
+  /* border: black solid 1px; */
+}
+
+.chatBoxMessageImage {
+  width: 60%;
+  height: 60%;
+  border-radius: 50%;
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
+.chatBoxMessageCell {
+  /* border: black solid 1px; */
+  padding: 5px 5px 0px 0px;
+}
+
+.chatBoxMessageTimestampCell {
+  padding: 3px 5px 3px 0px;
+  vertical-align: bottom;
+  text-align: right;
+  /* border: black solid 1px; */
+}
+
+.chatBoxMessageTimePicker {
+  color: #730202;
+  font-size: 0.6vw;
+  background-color: inherit;
+  cursor: pointer;
+  border-style: none;
+}
+
+/* MESSAGE BUBBLE */
+
+.newMessageInputTable {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 6vh;
+  /* color: #730202;
+  border: black solid 1px; */
+}
+
+.newMessageInputCell {
+  width: 85%;
+  padding: 0;
+}
+
+.newMessageInput {
+  border: #aeccf2 solid 2px;
+  border-right: none;
+  background-color: white;
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+  position: absolute;
+  font-size: 0.9vw;
+  font-weight: 400;
+  padding: 5px 15px 5px 15px;
+  width: 85%;
+  height: 100%;
+  resize: none;
+  bottom: 0;
+  left: 0;
+}
+.newMessageInput:focus {
+  border: #c01722 solid 2px;
+  outline: none;
+  color: #404040;
+}
+
+.newMessageButtonCell {
+  padding: 0;
+}
+
+.newMessageButton {
+  border: #aeccf2 solid 2px;
+  border-left: none;
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+  background-color: white;
+  color: #a6a6a6;
+  font-size: 1vw;
+  font-weight: 400;
+  text-align: center;
+  width: 100%;
+  height: 100%;
+}
+
+.newMessageButton:hover {
+  cursor: pointer;
+  /* background-color: #d9d9d9; */
+  border: #c01722 solid 2px;
+  color: white;
+  background-color: #c01722;
+  transition: 0.3s;
+}
+
+/* .centeredChatbox {
+  text-align: center;
+  margin: 0;
+  position: absolute;
+  width: 100%;
+  top: 50%;
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+}
+
+.centeredChatbox h1 {
+  color: black;
+} */
+

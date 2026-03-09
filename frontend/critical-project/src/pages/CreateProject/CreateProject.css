@@ -1,0 +1,211 @@
+  #createProjectGeneralContainer {
+  height: 100vh;
+  display: flex;
+  /* Direction of the items, can be row or column */
+  flex-direction: column;
+}
+
+#createProjectMain {
+  flex: 1;
+  margin-top: 46px;
+  margin-bottom: 46px;
+}
+
+/* .showTaskFullWidthGrid td{
+border: black solid 1px;
+} */
+
+.createTaskNameInput {
+  width: 100%;
+  padding: 4px 10px 4px 10px;
+  background-color: white;
+  color: #730217;
+  border: #a6a6a6 solid 1px;
+  border-radius: 5px;
+  font-size: 1vw;
+  font-weight: 800;
+  height: 6vh;
+}
+
+.createProjectDescriptionInput {
+  width: 100%;
+  padding: 5px 10px 5px 10px;
+  background-color: white;
+  color: #404040;
+  border: #a6a6a6 solid 1px;
+  border-radius: 6px;
+  font-size: 0.9vw;
+  height: 24vh;
+  resize: none;
+}
+
+.createTaskLaboratorySelect {
+  width: 100%;
+  padding: 4px 10px 4px 10px;
+  background-color: white;
+  color: #404040;
+  border: #a6a6a6 solid 1px;
+  border-radius: 5px;
+  font-size: 0.9vw;
+  height: 6vh;
+}
+.createTaskLaboratorySelect:focus {
+  box-shadow: none !important;
+  outline: black solid 2px;
+  outline-offset: -2px;
+  border: none;
+  border-radius: 4px;
+}
+.createTaskLaboratorySelect:hover {
+cursor: pointer;
+}
+
+.showDropContentIconCell{ 
+text-align: center;
+}
+
+.showDropContentIconCell svg{ 
+  color: #a6a6a6;
+  height: 100%;
+  width: 40%;
+}
+
+.createProjectKeywordsInputDiv {
+  background-color: white;
+  color: #404040;
+  border: white solid 1px;
+  border-radius: 5px;
+  font-size: 0.9vw;
+  width: 100%;
+  display: inline-flex;
+  height: 6vh;
+}
+
+.createProjectMembersInput {
+  width: 100%;
+  padding: 4px 10px 4px 10px;
+  background-color: white;
+  color: #404040;
+  border: #a6a6a6 solid 1px;
+  border-radius: 5px;
+  font-size: 0.9vw;
+  height: 6vh;
+}
+
+
+
+
+.createProjectTeamContainer {
+  max-height: 11.5vw;
+  background-color: white;
+  margin: 0;
+  padding: 5px 15px 10px 15px;
+  border: #a6a6a6 solid 1px;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+  border-bottom: none;
+}
+
+.createProjectTeamDiv {
+  margin-top: 4px;
+  border-top: #a6a6a6 solid 1px;
+}
+
+.createProjectSearchContainer {
+  background-color: #d9d9d9;
+  border: #a6a6a6 solid 1px;
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 5px;
+  overflow-y: auto;
+}
+
+.createProjectKeywordsCell {
+  width: 60%;
+  padding: 4px 0 0 0;
+}
+
+.createProjectKeywordsCell input {
+  width: 100%;
+  padding: 4px 10px 4px 10px;
+  background-color: white;
+  color: #404040;
+  border: none;
+  border-radius: 5px;
+  font-size: 0.9vw;
+}
+
+/* TEAM MEMBERS DROPDOWN START */
+.createProjectKeywordsOptions {
+  display: none;
+  position: absolute;
+  background-color: white;
+  width: 57.55%;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+  transition-delay: 1s;
+  padding-bottom: 5px;
+  max-height: 16vh;
+  overflow-y: auto;
+}
+
+.createProjectKeywordOptionCell {
+  color: #404040;
+  padding: 5px 10px 5px 10px;
+  margin: 0;
+  font-size: 0.9vw;
+}
+
+
+.createProjectKeywordsCell:hover .createProjectKeywordsOptions {
+  display: block;
+}
+/* PREREQUISITES DROPDOWN END */
+
+.createProjectButtonCell {
+  width: 35%;
+  padding: 0;
+}
+
+.createProjectButton {
+  width: 100%;
+  height: 6vh;
+  background-color: white;
+  color: #a6a6a6;
+  border: #a6a6a6 solid 2px;
+  border-radius: 5px;
+  font-size: 1vw;
+}
+.createProjectButton:hover {
+  cursor: pointer;
+  color: white;
+  background-color: #c01722;
+  border: #c01722 solid 2px;
+}
+
+.createProjectButtonsBox {
+  padding: 4% 2% 2% 2%;
+  background-color: #f2f2f2;
+}
+
+
+
+
+
+
+
+
+
+
+.centeredCreateProject {
+  text-align: center;
+  margin: 0;
+  position: absolute;
+  width: 100%;
+  top: 50%;
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+}
+
+.centeredCreateProject h1 {
+  color: black;
+}

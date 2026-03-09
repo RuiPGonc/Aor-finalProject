@@ -1,0 +1,341 @@
+.topnav {
+  background-color: #730217;
+  height: 46px;
+  color: #D9D9D9;
+  position: fixed;
+  top: 0px;
+  width: 100%;
+  z-index: 1;
+}
+
+.topnav select {
+  float: right;
+  margin-top: 14px;
+  margin-right: 25px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: inherit;
+  color: #D9D9D9;
+  border-style: none;
+}
+
+.topnav select option {
+  float: right;
+  margin-top: 14px;
+  margin-right: 25px;
+  font-size: 14px;
+  cursor: pointer;
+  background-color: #404040;
+  color: #D9D9D9;
+  border-style: none;
+}
+
+.headerCriticalIcon {
+  position: absolute;
+  text-align: center;
+  left: 0;
+  width: 46px;
+  height: 46px;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+.headerCriticalIcon img {
+  position: relative;
+  height: 20px;
+  width: 20px;
+  top: 7px;
+}
+
+#pageName {
+  font-size: 16px;
+  font-weight: 300;
+  position: absolute;
+  display: inline;
+  color: #D9D9D9;
+  text-align: left;
+  padding-right: 15px;
+  top: 12px;
+  left: 70px;
+}
+
+.headerIcon {
+  color: #D9D9D9;
+  float: right;
+  margin: 8px 25px 0px 0px;
+}
+
+.headerIcon:hover {
+  cursor: pointer;
+  color: white;
+}
+
+.logoutButton svg {
+  position: relative;
+  height: 20px;
+  width: 20px;
+}
+
+.homeButton svg {
+  height: 25px;
+  width: 25px;
+}
+
+.alertIcon svg {
+  position: relative;
+  top: 1px;
+  height: 23px;
+  width: 23px;
+}
+
+.profilePictureBox:hover {
+  cursor: pointer;
+}
+
+.profilePicture {
+  width: 32px;
+  height: 32px;
+  border-radius: 20px;
+}
+
+.topnav h4 {
+    float: right;
+    color: #D9D9D9;
+    text-align: left;
+    padding-right: 20px;
+    margin-top: 14px;
+    margin-bottom: 0px;
+    font-size: 14px;
+    font-weight: 400;
+  }
+
+
+
+
+/* ---------------------------------------------------------------- */
+
+/* propriedades dos links da barra de navegação */
+/* .topnav a {
+  color: #f2dbae;
+  float: right;
+  height: 20px;
+  padding: 15px 13px 11px 13px;
+  text-align: center;
+  width: 20px;
+  cursor: pointer;
+  text-decoration: none;
+} */
+
+/* .topnav select {
+  float: right;
+  margin-top: 15px;
+  margin-left: 25px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: #536173;
+  color: #f2dbae;
+  border-style: none;
+} */
+
+/* propriedades da modificação hover sobre os icones dos links */
+/* .topnav a:hover {
+  background-color: #f2dbae;
+  color: #536173;
+} */
+
+/* propridades do input (textbox do nome do utilizador) da barra de navegação*/
+
+
+/* propriedades da imagem de perfil na barra de navegação e do seu elemento pai */
+
+.homeIcon {
+  height: 22px;
+  width: 22px;
+  position: relative;
+  top: -4px;
+}
+
+.dropdownDiv {
+  position: relative;
+}
+
+.alertNumberDiv {
+  text-align: center;
+  height: 20px;
+  width: 20px;
+  color: white;
+  position: relative;
+  top: -15px;
+  left: 10px;
+  background-color:red;
+  border-radius: 50%;
+  padding-top: 4.5px;
+}
+
+.alertNumber {
+  font-size: 10px;
+}
+
+.alertBox {
+  display: block;
+  position: absolute;
+  right: 5%;
+  top: 55px;
+  background-color:#404040;
+  font-size: 0.8vw;
+  width: 40%;
+  max-height: 60vh;
+  overflow-y: auto;
+  border-collapse: collapse;
+}
+
+.alertRow {
+  border-bottom: #d9d9d9 solid 1px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  height: 5vh;
+}
+
+.alertBox td {
+  color: white;
+}
+
+.alertCell {
+  padding-left: 10px;
+  cursor: pointer;
+  font-size: 0.8vw;
+}
+
+.iconCell {
+  width: 3%;
+  text-align: left;
+}
+
+.checkIconDiv {
+  text-align: center;
+  margin-right: 10px;
+}
+
+#checkAlertItem {
+  height: 15px;
+  width: 15px;
+}
+
+#checkAlertItem:hover {
+  cursor: pointer;
+  color: #AECCF2;
+  transition: 0.3s;
+}
+
+/* definir cor do header do alerta quando aberto */
+.alertRow .accordion{
+  --bs-accordion-active-bg: none;
+  --bs-accordion-border-radius: 0;
+  --bs-accordion-border-width: 0;
+  --bs-accordion-inner-border-radius: 0;
+}
+
+.alertRow .accordion-header {
+  background-color: #404040b0;
+}
+
+.alertAccordionTable {
+  background-color:none;
+  width: 100%;
+  height: 100%;
+}
+
+/* aparência do botão inicial do acordeão */
+.alertRow .accordion-button {
+  background-color: inherit;
+  width: 100%;
+  padding: 0;
+  height: 5vh;
+  border-radius: 0;
+}
+/* aparência do botão inicial do acordeão */
+.alertRow .accordion-button:hover {
+  background-color: #404040;
+}
+
+/* esconde a seta do acordeão */
+.alertRow .accordion-button::after {
+  display: none;
+}
+
+/* aparência da caixa inferior do acordeão aberto */
+.alertRow .accordion-body {
+  padding: 2% 10px 2% 10px;
+  background-color: #a6a6a6;
+  font-size: 0.8vw;
+}
+
+.alertBodyTable {
+  margin: 0;
+}
+
+.alertBodyTable td{
+  /* border: black solid 1px; */
+}
+
+.alertBodyTableRoutingCell{
+  text-align: right;
+  vertical-align: bottom;
+}
+
+.alertBodyTableRoutingCell p{
+  color: #d9d9d9;
+  padding-top: 15px;
+  margin: 0;
+  font-size: 0.8vw;
+  font-weight: 400;
+}
+.alertBodyTableButtonsCell {
+  padding-top: 10px;
+}
+
+.alertBodyRefuseButton, .alertBodyAcceptButton {
+  width: 45%;
+  height: 4vh;
+  border-radius: 3px;
+  border: white solid 1px;
+  background-color: inherit;
+  color: white;
+}
+
+.alertBodyRefuseButton {
+  float: left;
+}
+.alertBodyRefuseButton:hover {
+  border: #C01722 solid 2px;
+  color: #C01722;
+  background-color: #d9d9d9;
+  transition: 0.3s;
+}
+
+.alertBodyAcceptButton {
+  float: right;
+}
+.alertBodyAcceptButton:hover {
+  border: darkolivegreen solid 2px;
+  color: darkolivegreen;
+  background-color: #d9d9d9;
+  transition: 0.3s;
+}
+
+.alertBodyResponseButton {
+  width: 100%;
+  height: 4vh;
+  border-radius: 3px;
+  border: white solid 1px;
+  background-color: inherit;
+  color: white;
+}
+
+.alertBodyTableRoutingCell p:hover{
+  color: white;
+  transition: 0.3s;
+  cursor: pointer;
+  text-decoration: underline;
+}

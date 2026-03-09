@@ -1,0 +1,25 @@
+.backButtonDiv {
+  position: absolute;
+  top: 66px;
+  right: 25px;
+  z-index: 10;
+  font-size: 0.9vw;
+  color: #d9d9d9;
+  width: 10%;
+  text-align: right;
+}
+.backButtonDiv:hover {
+  color: #AECCF2;
+  cursor: pointer;
+}
+
+.backButtonDiv h6 {
+    font-size: 0.9vw;
+  }
+
+.backButtonDiv svg {
+  height: 100%;
+  width: 10%;
+  margin-bottom: 3px;
+  margin-right: 1px;
+}

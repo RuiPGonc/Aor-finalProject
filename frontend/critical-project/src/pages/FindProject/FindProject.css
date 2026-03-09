@@ -1,0 +1,144 @@
+#findProjectGeneralContainer {
+  height: 100vh;
+  display: flex;
+
+  /* Direction of the items, can be row or column */
+  flex-direction: column;
+}
+
+#findProjectMain {
+  flex: 1;
+  margin-top: 46px;
+  margin-bottom: 46px;
+}
+
+.findProjectLeftContainer{
+    height: 100%;
+    width: 33.33%;
+    margin-top: 46px;
+    position: fixed;
+    z-index: 0;
+    top: 0;
+    left: 0;
+    overflow-x: hidden;
+    padding: 4%;
+    /* background-color:beige; */
+}
+
+.findProjectFiltersBox {
+  position: relative;
+  top: 0;
+  height: 73vh;
+  background-color: #d9d9d9;
+  padding: 18px 10% 5% 10%;
+  overflow-y: auto;
+}
+
+.findProjectFiltersBox h1 {
+  color:#730217;
+  font-size: 2vw;
+  font-weight: 600;
+  margin-bottom: 5%;
+  margin-top: 1vh;
+}
+
+.filterAccordionContainer {
+  margin-bottom: 0;
+}
+
+.filterAccordionHeader .accordion-header{
+  background-color:#f2f2f2;
+  border-radius: 0;
+}
+
+.filterAccordionHeader .accordion-button{
+  width: 100%;
+  background-color:#f2f2f2;
+  height: 5vh;
+  color: #404040;
+  padding: 10px;
+  font-size: 1vw;
+  font-weight: 400;
+}
+
+.filterAccordionBody .accordion-body{
+  width: 100%;
+  background-color:white;
+  color: #404040;
+  padding: 10px 10px 10px 10px;
+  font-size: 1vw;
+  font-weight: 400;
+}
+
+.checkboxFilter{
+  font-size: 0.9vw;
+  color: #404040;
+  font-weight: 400;
+}
+
+.checkboxFilter input{
+  margin-right: 0;
+}
+
+.checkboxFilter span{
+  font-size: 0.8vw;
+  font-family: "Be Vietnam Pro", sans-serif;
+  padding: 5px 10px 0px 10px;
+}
+
+.MuiTypography-body1{
+  padding-left: 0 !important;
+}
+
+.filterSearchTextInput {
+ width: 100%;
+ margin-top: 0;
+ padding: 5px;
+ font-size: 0.8vw;
+ border: #d9d9d9 solid 1px;
+ border-radius: 5px;
+}
+
+.findProjectRightContainer{
+  height: 100%;
+  width: 66.66%;
+  margin-top: 46px;
+  position: fixed;
+  z-index: 0;
+  top: 0;
+  left: 33.33%;
+  overflow-x: hidden;
+  padding: 4%;
+  /* background-color:antiquewhite; */
+}
+
+.centeredFindProject {
+  text-align: center;
+  margin: 0;
+  position: absolute;
+  width: 100%;
+  top: 50%;
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+}
+
+.findProjectListIconCell {
+  text-align: center;
+  width: 5%;
+  padding-bottom: 2px;
+}
+
+.findProjectListIconCell  svg {
+  width: 55%;
+  height: 100%;
+  color:#A6A6A6;
+}
+.findProjectListIconCell svg:hover {
+  color: #8fafd4;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.centeredFindProject h1 {
+  color: black;
+}
